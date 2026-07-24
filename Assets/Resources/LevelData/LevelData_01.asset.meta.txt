@@ -1,0 +1,16 @@
+// Unity ScriptableObject assets are binary/YAML files created in the Editor.
+// The LevelData ScriptableObjects for Levels 1-10 must be created via the
+// Unity Editor using: Assets > Create > JumpChain > Level Data
+// 
+// Level 1  – "Learn the Jump"        – 60m  – 5 coins  – 3 rocks  – forest
+// Level 2  – "Rock Jumper"           – 65m  – 8 coins  – rocks
+// Level 3  – "Coin Collector"        – 70m  – 15 coins
+// Level 4  – "Cross the Gap"         – 75m  – 8 coins  – 1 water gap
+// Level 5  – "Moving Ground"         – 80m  – 10 coins – moving platform
+// Level 6  – "Spring Frog"           – 85m  – 10 coins – jump pads
+// Level 7  – "Double Trouble"        – 90m  – 12 coins – 2 obstacle types
+// Level 8  – "Full Harvest"          – 95m  – 20 coins – all coins required
+// Level 9  – "Long Jump"             – 120m – 10 coins – large gap
+// Level 10 – "Mini Boss Course"      – 150m – 25 coins – mixed obstacles
+//
+// See LevelDataSetup.cs for the runtime bootstrap that creates these assets.
